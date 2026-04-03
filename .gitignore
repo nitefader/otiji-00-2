@@ -1,0 +1,48 @@
+# === SECRETS - NEVER COMMIT ===
+.env
+connection.py
+keys.py
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# === VIRTUAL ENVIRONMENT ===
+venv/
+.venv/
+env/
+ENV/
+
+# === DATABASE & TRADE DATA ===
+*.db
+*.sqlite
+*.sqlite3
+trading_database.json
+backtest_database.json
+
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+
+# === BACKUP FILES ===
+BACKUP_*.py
+*_backup*.py
+*_back_up*.py
+*_BACKUP*.py
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === LOGS ===
+*.log
+logs/
